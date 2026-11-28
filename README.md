@@ -58,7 +58,7 @@ npx skills experimental_install
 
 # Install a new skill (or all skills from a repo) into .agents/skills/ + symlink into .claude/skills/
 npx skills add <owner>/<repo> --skill <skill-name> -y
-npx skills add avrymi-asraf/agent-skills --all
+npx skills add avreymi-asraf/skills --all
 
 # Check for upstream skill updates and update project skills
 npx skills check
